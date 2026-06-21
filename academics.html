@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academics, P&amp;O International Learning Academy</title>
+  <meta name="description" content="Explore P&O's bilingual academic program, Preschool (Maternelle), Primary (Primaire), and Online Learning, all taught in French and English in Douala, Cameroon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- UTILITY BAR -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <nav class="utility-bar__actions" aria-label="Quick actions">
+        <a href="announcements.html" class="util-page-link" data-i18n="util.announcements">Announcements</a>
+        <a href="calendar.html" class="util-page-link" data-i18n="util.calendar">Calendar</a>
+        <span class="util-bar__divider" aria-hidden="true">|</span>
+        <button class="lang-toggle" id="lang-toggle" aria-pressed="false" aria-label="Passer en français">
+          <span class="lang-toggle__label">EN</span>
+          <span class="lang-toggle__indicator" aria-hidden="true"></span>
+          <span class="lang-toggle__label">FR</span>
+        </button>
+        <a href="https://www.facebook.com/pointernationallearningacademy" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#tiktok" class="social-icon" aria-label="TikTok">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.17 8.17 0 0 0 4.78 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/></svg>
+        </a>
+        <a href="#instagram" class="social-icon" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#twitter" class="social-icon" aria-label="X (Twitter)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="P&O International Learning Academy Home">
+        <img src="assets/logo.jpg" alt="P&O International Learning Academy logo" class="logo__img" width="60" height="60" />
+        <div class="logo__text">
+          <span class="logo__name">P&amp;O International</span>
+          <span class="logo__sub">Learning Academy</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list" role="list">
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="about.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.our-school">Our School</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="about.html#mission" class="dropdown__link" data-i18n="nav.mission">Mission &amp; Values</a>
+              <a href="about.html#pillars" class="dropdown__link" data-i18n="nav.approach">Our Approach</a>
+              <a href="about.html#about" class="dropdown__link" data-i18n="nav.about-us">About Us</a>
+              <a href="staff.html" class="dropdown__link" data-i18n="nav.our-team">Our Team</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="admissions.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.admissions">Admissions</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="admissions.html#enroll" class="dropdown__link" data-i18n="nav.enroll">Enroll</a>
+              <a href="admissions.html#visit" class="dropdown__link" data-i18n="nav.visit">Schedule a Visit</a>
+              <a href="admissions.html#fees" class="dropdown__link" data-i18n="nav.fees">Fees &amp; Scholarships</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="academics.html" class="main-nav__link is-active" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.academics">Academics</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="academics.html#preschool" class="dropdown__link" data-i18n="nav.preschool">Preschool (Maternelle)</a>
+              <a href="academics.html#primary" class="dropdown__link" data-i18n="nav.primary">Primary (Primaire)</a>
+              <a href="academics.html#online" class="dropdown__link" data-i18n="nav.online">Online Learning</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="school-life.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.school-life">School Life</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="school-life.html#arts" class="dropdown__link" data-i18n="nav.arts">Arts &amp; Music</a>
+              <a href="school-life.html#sports" class="dropdown__link" data-i18n="nav.sports">Sports &amp; Theatre</a>
+              <a href="school-life.html#science" class="dropdown__link" data-i18n="nav.science">Science &amp; Technology</a>
+              <a href="school-life.html#gardening" class="dropdown__link" data-i18n="nav.gardening">Gardening &amp; Outings</a>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="contact.html" class="main-nav__link" data-i18n="nav.contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <a href="admissions.html#enroll" class="nav-enroll" data-i18n="util.enroll-now">Enroll Now</a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <ul role="list">
+        <li><a href="about.html" class="mobile-menu__link" data-i18n="nav.our-school">Our School</a></li>
+        <li><a href="staff.html" class="mobile-menu__link" data-i18n="nav.our-team">Our Team</a></li>
+        <li><a href="admissions.html" class="mobile-menu__link" data-i18n="nav.admissions">Admissions</a></li>
+        <li><a href="academics.html" class="mobile-menu__link" data-i18n="nav.academics">Academics</a></li>
+        <li><a href="school-life.html" class="mobile-menu__link" data-i18n="nav.school-life">School Life</a></li>
+        <li><a href="contact.html" class="mobile-menu__link" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="announcements.html" class="mobile-menu__link" data-i18n="util.announcements">Announcements</a></li>
+        <li><a href="calendar.html" class="mobile-menu__link" data-i18n="util.calendar">Calendar</a></li>
+        <li><a href="admissions.html#enroll" class="mobile-menu__btn" data-i18n="util.enroll-now">Enroll Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Academics">
+      <div class="page-hero__bg">
+        <img src="assets/Student in Classroom.jpeg" alt="" width="1200" height="800" fetchpriority="high" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="breadcrumb.home">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">›</span>
+          <span aria-current="page" data-i18n="nav.academics">Academics</span>
+        </nav>
+        <p class="section-eyebrow section-eyebrow--light" data-i18n="acad_page.eyebrow">A Complete Education</p>
+        <h1 class="page-hero__title" data-i18n="acad_page.title">World-Class Learning<br><em>in Two Languages</em></h1>
+        <p class="page-hero__sub" data-i18n="acad_page.sub">From preschool through primary, our bilingual curriculum prepares every child for academic success and global citizenship.</p>
+      </div>
+    </section>
+
+    <!-- INFO BAND -->
+    <div class="info-band">
+      <div class="container info-band__grid">
+        <div class="info-item">
+          <div class="info-item__label" data-i18n="acad_page.info.languages.label">Languages</div>
+          <div class="info-item__value" data-i18n="acad_page.info.languages.value">French &amp; English</div>
+        </div>
+        <div class="info-item">
+          <div class="info-item__label" data-i18n="acad_page.info.program.label">Program</div>
+          <div class="info-item__value" data-i18n="acad_page.info.program.value">Preschool – Grade 6 / Maternelle – CM2</div>
+        </div>
+        <div class="info-item">
+          <div class="info-item__label" data-i18n="acad_page.info.curriculum.label">Curriculum</div>
+          <div class="info-item__value" data-i18n="acad_page.info.curriculum.value">Bilingual &amp; Child Centred</div>
+        </div>
+        <div class="info-item">
+          <div class="info-item__label" data-i18n="acad_page.info.online.label">Online</div>
+          <div class="info-item__value" data-i18n="acad_page.info.online.value">Platform Available</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRESCHOOL -->
+    <section style="padding-block: var(--sp-20); background: var(--cream);" id="preschool" aria-labelledby="preschool-heading">
+      <div class="container">
+        <div class="content-grid" style="align-items:center;" data-reveal>
+          <div>
+            <p class="section-eyebrow" data-i18n="acad_page.preschool.eyebrow">Ages 3 – 5</p>
+            <h2 id="preschool-heading" class="section-heading" style="white-space: nowrap; font-size: clamp(1.5rem, 3.6vw, 2.75rem);">Preschool (Maternelle)</h2>
+            <p style="color:var(--ink-muted); line-height:1.75; margin-top: var(--sp-4);" data-i18n="acad_page.preschool.body1">Our Maternelle program covers Petite Section (PS), Moyenne Section (MS), and Grande Section (GS), the three years that form the essential foundation for all future learning.</p>
+            <p style="color:var(--ink-muted); line-height:1.75; margin-top: var(--sp-4);" data-i18n="acad_page.preschool.body2">At P&amp;O, preschool is not just preparation, it is a rich, joyful adventure. Children develop language skills in both French and English through play, storytelling, singing, discovery, and structured activities designed to stimulate curiosity and build confidence.</p>
+            <div style="display:grid; gap: var(--sp-3); margin-top: var(--sp-6);">
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.preschool.item1">Fully bilingual play-based curriculum</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.preschool.item2">Small class sizes for individual attention</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.preschool.item3">Daily art, music, movement, and storytelling</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.preschool.item4">Nurturing environment for social-emotional growth</span>
+              </div>
+            </div>
+            <a href="admissions.html#enroll" class="btn btn--primary mt-6" data-i18n="acad_page.preschool.cta">Enroll in Maternelle</a>
+          </div>
+          <div class="shuffle-grid" data-shuffle-grid role="img" aria-label="A mosaic of P&O Maternelle students at play and learning">
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Playground%20With%20Kids.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Student%20in%20Classroom.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Playground%20swing.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Side%20View%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Top%20View%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/View%20from%20Top%20of%20building%20Kids%20in%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Buiding%20View%20from%20Playground%20swing.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Extra%20Curriulum%20activity%20Karate.jpg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Top%20View%20Side%20Building.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Stall%20and%20Founder.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Staff%20.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/playground%20Area%20With%20Games.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Buiding%20View%20from%20Playground%20Mitiple%20Games%20Over%20View.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Students%20Recongnition%20Staff%20giving%20out%20Gifts.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Teachers%20and%20Staff%20with%20Local%20Chief%20Teachers%20in%20White%20Coat.jpeg');"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIMARY -->
+    <section style="padding-block: var(--sp-20); background: var(--surface);" id="primary" aria-labelledby="primary-heading">
+      <div class="container">
+        <div class="content-grid" style="align-items:center;" data-reveal>
+          <div class="shuffle-grid" data-shuffle-grid role="img" aria-label="A mosaic of P&O Primary students learning and at play">
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Side%20View%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Student%20in%20Classroom.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Playground%20With%20Kids.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Top%20View%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Playground%20swing.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/View%20from%20Top%20of%20building%20Kids%20in%20Playground.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Buiding%20View%20from%20Playground%20swing.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Top%20View%20Side%20Building.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Stall%20and%20Founder.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Staff%20.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Extra%20Curriulum%20activity%20Karate.jpg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/playground%20Area%20With%20Games.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Buiding%20View%20from%20Playground%20Mitiple%20Games%20Over%20View.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Students%20Recongnition%20Staff%20giving%20out%20Gifts.jpeg');"></div>
+            <div class="shuffle-grid__cell" style="background-image: url('assets/Teachers%20and%20Staff%20with%20Local%20Chief%20Teachers%20in%20White%20Coat.jpeg');"></div>
+          </div>
+          <div>
+            <p class="section-eyebrow" data-i18n="acad_page.primary.eyebrow">Ages 6 – 12</p>
+            <h2 id="primary-heading" class="section-heading" style="white-space: nowrap; font-size: clamp(1.5rem, 3.6vw, 2.75rem);">Primary School (Primaire)</h2>
+            <p style="color:var(--ink-muted); line-height:1.75; margin-top: var(--sp-4);" data-i18n="acad_page.primary.body1">Our Primary School Program runs from Class 1 (CP) through Class 6 (CM2), building a rigorous, bilingual academic foundation through Mathematics, Sciences, Languages, Social Studies, and the Arts.</p>
+            <p style="color:var(--ink-muted); line-height:1.75; margin-top: var(--sp-4);" data-i18n="acad_page.primary.body2">At P&amp;O, primary education is about depth, not just coverage. We teach children how to think, to question, analyse, and communicate their ideas with precision and confidence in both French and English.</p>
+            <div style="display:grid; gap: var(--sp-3); margin-top: var(--sp-6);">
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.primary.item1">Core subjects taught in French &amp; English</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.primary.item2">Mathematics, Sciences, Languages, Social Studies</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.primary.item3">Critical thinking and project-based assignments</span>
+              </div>
+              <div style="display:flex; gap: var(--sp-3); align-items:flex-start;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:2px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span style="color:var(--ink-muted);" data-i18n="acad_page.primary.item4">Regular parent progress reports and meetings</span>
+              </div>
+            </div>
+            <a href="admissions.html#enroll" class="btn btn--primary mt-6" data-i18n="acad_page.primary.cta">Enroll in Primary</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLINE LEARNING -->
+    <section style="padding-block: var(--sp-20); background: var(--cream);" id="online" aria-labelledby="online-heading">
+      <div class="container">
+        <div class="values-intro" data-reveal>
+          <div class="values-intro__copy">
+            <p class="section-eyebrow" data-i18n="acad_page.online.eyebrow">Flexible Learning</p>
+            <h2 id="online-heading" class="section-heading" style="white-space: nowrap; font-size: clamp(1.5rem, 3.6vw, 2.75rem);" data-i18n="acad_page.online.heading">Online Learning Platform</h2>
+            <p class="values-intro__sub" data-i18n="acad_page.online.intro">Learning that travels with your family. Our online program mirrors the bilingual experience of our in-person classrooms, so children stay engaged, on-track, and connected to their P&amp;O teachers wherever they are.</p>
+          </div>
+          <div class="values-intro__visual" aria-hidden="true">
+            <div class="card-stack">
+              <article class="card-stack__card card-stack__card--cyan">
+                <div class="card-stack__icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h3 class="card-stack__title">Live Bilingual Classes</h3>
+                <p class="card-stack__desc">Real-time French &amp; English lessons with your P&amp;O teachers.</p>
+              </article>
+              <article class="card-stack__card card-stack__card--sage">
+                <div class="card-stack__icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </div>
+                <h3 class="card-stack__title">Digital Resources</h3>
+                <p class="card-stack__desc">Lessons, exercises and reading at your fingertips, anytime.</p>
+              </article>
+              <article class="card-stack__card card-stack__card--gold">
+                <div class="card-stack__icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3 class="card-stack__title">Parent Visibility</h3>
+                <p class="card-stack__desc">Track progress and teacher feedback in our secure portal.</p>
+              </article>
+              <article class="card-stack__card card-stack__card--azure">
+                <div class="card-stack__icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <h3 class="card-stack__title">Flexible Scheduling</h3>
+                <p class="card-stack__desc">Same curriculum, same qualifications, on your family's schedule.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="feature-grid feature-grid--online" data-stagger>
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title" data-i18n="acad_page.online.feat1.title">Live Bilingual Classes</h3>
+              <p class="feature-card__desc" data-i18n="acad_page.online.feat1.desc">Students connect with their P&amp;O teachers in real time via our secure video platform. All sessions are conducted bilingually, maintaining the same quality as our in-person program.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title" data-i18n="acad_page.online.feat2.title">Digital Resources</h3>
+              <p class="feature-card__desc" data-i18n="acad_page.online.feat2.desc">All lesson materials, exercises, and reading resources are available in the online portal. Students can access their curriculum at any time, supporting both independent and guided study.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title" data-i18n="acad_page.online.feat3.title">Parent Visibility</h3>
+              <p class="feature-card__desc" data-i18n="acad_page.online.feat3.desc">Parents have full access to their child's online learning progress, attendance records, and teacher feedback through our secure parent portal, keeping you informed and involved every step of the way.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title" data-i18n="acad_page.online.feat4.title">Flexible Scheduling</h3>
+              <p class="feature-card__desc" data-i18n="acad_page.online.feat4.desc">Designed for families who travel, live internationally, or need additional flexibility. Online students follow the same curriculum as our in-person learners and receive the same qualifications upon completion.</p>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top: var(--sp-10);">
+          <a href="contact.html" class="btn btn--primary" data-i18n="acad_page.online.cta">Enquire About Online Learning</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM OVERVIEW -->
+    <section style="padding-block: var(--sp-20); background: var(--surface);" aria-labelledby="curriculum-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-eyebrow" data-i18n="acad_page.curriculum.eyebrow">What We Teach</p>
+          <h2 id="curriculum-heading" class="section-heading section-heading--center" data-i18n="acad_page.curriculum.heading">Curriculum Overview</h2>
+        </div>
+        <div class="curriculum-grid" data-stagger>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.lang.title">Languages</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.lang.desc">French, English, Reading &amp; Writing, Oral Expression, Literature</p>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                <line x1="8" y1="6" x2="16" y2="6"/>
+                <path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.math.title">Mathematics</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.math.desc">Arithmetic, Geometry, Problem Solving, Logical Reasoning</p>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/>
+                <path d="M8.5 2h7"/>
+                <path d="M7 16h10"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.sci.title">Sciences</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.sci.desc">Natural Sciences, Environmental Studies, Basic Physics &amp; Chemistry</p>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.social.title">Social Studies</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.social.desc">Cameroonian History, Geography, Civic Education, World Cultures</p>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"/>
+                <circle cx="6" cy="18" r="3"/>
+                <circle cx="18" cy="16" r="3"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.arts.title">Arts &amp; Music</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.arts.desc">Visual Arts, Drawing, Painting, Music Appreciation, Choir</p>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <div class="curriculum-card__body">
+              <h4 class="curriculum-card__title" data-i18n="acad_page.curriculum.tech.title">Technology</h4>
+              <p class="curriculum-card__desc" data-i18n="acad_page.curriculum.tech.desc">Computer Fundamentals, Digital Literacy, Online Safety, Coding Basics</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="admissions-cta" aria-labelledby="acad-cta-heading">
+      <div class="container admissions-cta__inner">
+        <div class="admissions-cta__text">
+          <p class="section-eyebrow section-eyebrow--light" data-i18n="acad_page.cta.eyebrow">Give Your Child the Best</p>
+          <h2 id="acad-cta-heading" class="admissions-cta__heading" data-i18n="acad_page.cta.heading">Ready to Begin?</h2>
+          <p class="admissions-cta__sub" data-i18n="acad_page.cta.sub">Join a growing community of families who have chosen P&amp;O International Learning Academy for bilingual excellence in Douala.</p>
+        </div>
+        <div class="admissions-cta__actions">
+          <a href="admissions.html#enroll" class="btn btn--gold btn--lg" data-i18n="acad_page.cta.btn1">Enroll Now</a>
+          <a href="admissions.html#visit" class="btn btn--outline-white btn--lg" data-i18n="acad_page.cta.btn2">Visit Our Campus</a>
+          <a href="contact.html" class="btn btn--ghost-white btn--lg" data-i18n="acad_page.cta.btn3">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container footer__top-grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="P&O International Learning Academy Home">
+            <img src="assets/logo.jpg" alt="P&O International Learning Academy" width="52" height="52" />
+            <div>
+              <span class="footer__logo-text">P&amp;O International</span>
+              <span class="footer__logo-sub">Learning Academy</span>
+            </div>
+          </a>
+          <address class="footer__address">
+            <p>Logpom (Obama City)<br>Douala 5th District, Cameroon</p>
+            <p><a href="tel:+237673613507">+(237) 673 61 35 07</a></p>
+            <p><a href="mailto:info@pointernationallearningacademy.org">info@pointernationallearningacademy.org</a></p>
+            <p class="footer__hours" data-i18n="footer.hours">Mon–Fri &nbsp; 7:00 AM – 5:00 PM</p>
+          </address>
+          <div class="footer__social" aria-label="Follow us on social media">
+            <a href="https://www.facebook.com/pointernationallearningacademy" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#instagram" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#twitter" class="social-icon" aria-label="X (Twitter)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#tiktok" class="social-icon" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.17 8.17 0 0 0 4.78 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col1">Our School</h4>
+            <ul role="list">
+              <li><a href="about.html#mission" data-i18n="footer.link.mission">Mission &amp; Values</a></li>
+              <li><a href="about.html#pillars" data-i18n="footer.link.approach">Our Approach</a></li>
+              <li><a href="about.html#about" data-i18n="footer.link.about-us">About Us</a></li>
+              <li><a href="school-life.html" data-i18n="footer.link.school-life">School Life</a></li>
+              <li><a href="staff.html" data-i18n="footer.link.our-team">Our Team</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col2">Admissions</h4>
+            <ul role="list">
+              <li><a href="admissions.html#enroll" data-i18n="footer.link.enroll">Enroll Now</a></li>
+              <li><a href="admissions.html#visit" data-i18n="footer.link.visit">Schedule a Visit</a></li>
+              <li><a href="admissions.html#fees" data-i18n="footer.link.fees">Fees &amp; Scholarships</a></li>
+              <li><a href="contact.html" data-i18n="footer.link.contact-admissions">Contact Admissions</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col3">Academics</h4>
+            <ul role="list">
+              <li><a href="academics.html#preschool" data-i18n="footer.link.preschool">Preschool (Maternelle)</a></li>
+              <li><a href="academics.html#primary" data-i18n="footer.link.primary">Primary (Primaire)</a></li>
+              <li><a href="academics.html#online" data-i18n="footer.link.online">Online Learning</a></li>
+              <li><a href="school-life.html" data-i18n="footer.link.extracurriculars">Extracurriculars</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col4">Quick Links</h4>
+            <ul role="list">
+              <li><a href="contact.html" data-i18n="footer.link.contact-us">Contact Us</a></li>
+              <li><a href="admissions.html" data-i18n="footer.link.admissions">Admissions</a></li>
+              <li><a href="calendar.html" data-i18n="footer.link.calendar">School Calendar</a></li>
+              <li><a href="announcements.html" data-i18n="footer.link.announcements">Announcements</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy" data-i18n="footer.copy">© 2025 P&amp;O International Learning Academy · Douala, Cameroon. All rights reserved.</p>
+        <nav aria-label="Legal links">
+          <a href="#privacy" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#terms" data-i18n="footer.terms">Terms of Use</a>
+          <a href="#accessibility" data-i18n="footer.accessibility">Accessibility</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-fab" aria-label="Contact us" id="chat-fab">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="chat-fab__label" data-i18n="chat.label">Contact Us</span>
+  </button>
+  <div class="modal-backdrop" id="modal-backdrop" hidden aria-hidden="true"></div>
+  <div class="contact-modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="contact-modal__panel">
+      <button class="contact-modal__close" id="modal-close" aria-label="Close contact panel">&#x2715;</button>
+      <h2 class="contact-modal__title" id="modal-title" data-i18n="modal.title">Contact P&amp;O Academy</h2>
+      <p class="contact-modal__subtitle" data-i18n="modal.subtitle">We'd love to hear from you. Reach us in French or English.</p>
+      <hr class="contact-modal__divider" />
+      <div class="contact-modal__row">
+        <div class="contact-modal__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.57a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div class="contact-modal__info">
+          <span class="contact-modal__label" data-i18n="modal.phone">Phone</span>
+          <div class="contact-modal__value"><a href="tel:+237673613507">+(237) 673 61 35 07</a></div>
+        </div>
+      </div>
+      <div class="contact-modal__row">
+        <div class="contact-modal__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="contact-modal__info">
+          <span class="contact-modal__label" data-i18n="modal.email">Email</span>
+          <div class="contact-modal__value"><a href="mailto:info@pointernationallearningacademy.org">info@pointernationallearningacademy.org</a></div>
+        </div>
+      </div>
+      <div class="contact-modal__actions">
+        <a href="mailto:info@pointernationallearningacademy.org" class="btn btn--primary" data-i18n="modal.send">Send Email</a>
+        <a href="tel:+237673613507" class="btn btn--outline-white" style="background:var(--color-navy);border-color:var(--color-navy)" data-i18n="modal.call">Call Us</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+  <script src="lang.js"></script>
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

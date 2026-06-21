@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Calendar, P&amp;O International Learning Academy</title>
+  <meta name="description" content="View the P&O International Learning Academy school calendar, term dates, events, holidays, and important dates for the 2025–2026 academic year in Douala, Cameroon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- UTILITY BAR -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <nav class="utility-bar__actions" aria-label="Quick actions">
+        <a href="announcements.html" class="util-page-link" data-i18n="util.announcements">Announcements</a>
+        <a href="calendar.html" class="util-page-link" data-i18n="util.calendar">Calendar</a>
+        <span class="util-bar__divider" aria-hidden="true">|</span>
+        <button class="lang-toggle" id="lang-toggle" aria-pressed="false" aria-label="Passer en français">
+          <span class="lang-toggle__label">EN</span>
+          <span class="lang-toggle__indicator" aria-hidden="true"></span>
+          <span class="lang-toggle__label">FR</span>
+        </button>
+        <a href="https://www.facebook.com/pointernationallearningacademy" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#tiktok" class="social-icon" aria-label="TikTok">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.17 8.17 0 0 0 4.78 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/></svg>
+        </a>
+        <a href="#instagram" class="social-icon" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#twitter" class="social-icon" aria-label="X (Twitter)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="P&O International Learning Academy Home">
+        <img src="assets/logo.jpg" alt="P&O International Learning Academy logo" class="logo__img" width="60" height="60" />
+        <div class="logo__text">
+          <span class="logo__name">P&amp;O International</span>
+          <span class="logo__sub">Learning Academy</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list" role="list">
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="about.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.our-school">Our School</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="about.html#mission" class="dropdown__link" data-i18n="nav.mission">Mission &amp; Values</a>
+              <a href="about.html#pillars" class="dropdown__link" data-i18n="nav.approach">Our Approach</a>
+              <a href="about.html#about" class="dropdown__link" data-i18n="nav.about-us">About Us</a>
+              <a href="staff.html" class="dropdown__link" data-i18n="nav.our-team">Our Team</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="admissions.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.admissions">Admissions</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="admissions.html#enroll" class="dropdown__link" data-i18n="nav.enroll">Enroll</a>
+              <a href="admissions.html#visit" class="dropdown__link" data-i18n="nav.visit">Schedule a Visit</a>
+              <a href="admissions.html#fees" class="dropdown__link" data-i18n="nav.fees">Fees &amp; Scholarships</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="academics.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.academics">Academics</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="academics.html#preschool" class="dropdown__link" data-i18n="nav.preschool">Preschool (Maternelle)</a>
+              <a href="academics.html#primary" class="dropdown__link" data-i18n="nav.primary">Primary (Primaire)</a>
+              <a href="academics.html#online" class="dropdown__link" data-i18n="nav.online">Online Learning</a>
+            </div>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="school-life.html" class="main-nav__link" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.school-life">School Life</span> <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5l3.5 3 3.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="dropdown">
+              <a href="school-life.html#arts" class="dropdown__link" data-i18n="nav.arts">Arts &amp; Music</a>
+              <a href="school-life.html#sports" class="dropdown__link" data-i18n="nav.sports">Sports &amp; Theatre</a>
+              <a href="school-life.html#science" class="dropdown__link" data-i18n="nav.science">Science &amp; Technology</a>
+              <a href="school-life.html#gardening" class="dropdown__link" data-i18n="nav.gardening">Gardening &amp; Outings</a>
+            </div>
+          </li>
+          <li class="main-nav__item">
+            <a href="contact.html" class="main-nav__link" data-i18n="nav.contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <a href="admissions.html#enroll" class="nav-enroll" data-i18n="util.enroll-now">Enroll Now</a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <ul role="list">
+        <li><a href="about.html" class="mobile-menu__link" data-i18n="nav.our-school">Our School</a></li>
+        <li><a href="staff.html" class="mobile-menu__link" data-i18n="nav.our-team">Our Team</a></li>
+        <li><a href="admissions.html" class="mobile-menu__link" data-i18n="nav.admissions">Admissions</a></li>
+        <li><a href="academics.html" class="mobile-menu__link" data-i18n="nav.academics">Academics</a></li>
+        <li><a href="school-life.html" class="mobile-menu__link" data-i18n="nav.school-life">School Life</a></li>
+        <li><a href="contact.html" class="mobile-menu__link" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="announcements.html" class="mobile-menu__link" data-i18n="util.announcements">Announcements</a></li>
+        <li><a href="calendar.html" class="mobile-menu__link" data-i18n="util.calendar">Calendar</a></li>
+        <li><a href="admissions.html#enroll" class="mobile-menu__btn" data-i18n="util.enroll-now">Enroll Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="School Calendar">
+      <div class="page-hero__bg">
+        <img src="assets/Student in Classroom.jpeg" alt="" width="1200" height="800" fetchpriority="high" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="breadcrumb.home">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">›</span>
+          <span aria-current="page" data-i18n="cal_page.breadcrumb">Calendar</span>
+        </nav>
+        <p class="section-eyebrow section-eyebrow--light" data-i18n="cal_page.eyebrow">2025–2026 Academic Year</p>
+        <h1 class="page-hero__title" data-i18n="cal_page.title">School <em>Calendar</em></h1>
+        <p class="page-hero__sub" data-i18n="cal_page.sub">Term dates, events, holidays, and key dates for the current academic year at P&amp;O International Learning Academy.</p>
+      </div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section class="page-section page-section--cream" aria-labelledby="calendar-heading">
+      <div class="container">
+        <h2 id="calendar-heading" class="sr-only">School Calendar</h2>
+
+        <div class="cal-layout">
+          <div>
+
+            <!-- Month navigator -->
+            <div class="cal-nav" role="navigation" aria-label="Calendar navigation">
+              <button class="cal-nav__btn" id="cal-prev" aria-label="Previous month">&#8249;</button>
+              <span class="cal-nav__month" id="cal-month-label" aria-live="polite">May 2025</span>
+              <button class="cal-nav__btn" id="cal-next" aria-label="Next month">&#8250;</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="cal-grid" id="cal-grid" role="grid" aria-label="Calendar">
+              <div class="cal-grid__head" aria-label="Monday">M</div>
+              <div class="cal-grid__head" aria-label="Tuesday">T</div>
+              <div class="cal-grid__head" aria-label="Wednesday">W</div>
+              <div class="cal-grid__head" aria-label="Thursday">T</div>
+              <div class="cal-grid__head" aria-label="Friday">F</div>
+              <div class="cal-grid__head" aria-label="Saturday">S</div>
+              <div class="cal-grid__head" aria-label="Sunday">S</div>
+              <!-- Days rendered by JS -->
+            </div>
+
+            <!-- Legend -->
+            <div style="display:flex; flex-wrap:wrap; gap:var(--sp-4) var(--sp-5); font-size:0.8125rem; color:var(--ink-muted); margin-top:var(--sp-3);">
+              <span style="display:flex;align-items:center;gap:6px;"><span id="cal-legend-today" style="width:28px;height:28px;border-radius:50%;background:var(--forest-light);display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;color:var(--forest);">8</span> <span data-i18n="cal_page.legend.today">Today</span></span>
+              <span style="display:flex;align-items:center;gap:6px;"><span style="width:28px;height:28px;border-radius:50%;background:#fce8e8;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:600;color:#b94040;">14</span> <span data-i18n="cal_page.legend.holiday">Holiday / School Closed</span></span>
+              <span style="display:flex;align-items:center;gap:6px;position:relative;"><span style="position:relative;width:28px;height:28px;border-radius:50%;background:var(--cream);border:1px solid var(--border);display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;"><span style="font-size:0.75rem;">21</span><span style="position:absolute;bottom:1px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold);display:inline-block;"></span></span> <span data-i18n="cal_page.legend.event">Event</span></span>
+            </div>
+          </div>
+
+          <!-- Events list -->
+          <div>
+            <p class="cal-events-heading" id="cal-events-label" data-i18n="cal_page.events.heading">EVENTS THIS MONTH</p>
+            <div class="cal-events" id="cal-events" aria-labelledby="cal-events-label" aria-live="polite">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERM DATES -->
+    <section class="page-section page-section--white" aria-labelledby="terms-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-eyebrow" data-i18n="cal_page.terms.eyebrow">2025–2026 Academic Year</p>
+          <h2 id="terms-heading" class="section-heading section-heading--center" data-i18n="cal_page.terms.heading">Term Dates</h2>
+        </div>
+
+        <div class="cal-terms-band">
+          <div class="container cal-terms-band__grid">
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.term1.label">1st Term</div>
+              <div class="cal-term-item__dates">Sep 8 – Nov 28, 2025</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.term1.name">First Term</div>
+            </div>
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.break1.label">Holiday Break</div>
+              <div class="cal-term-item__dates">Dec 19, 2025 – Jan 5, 2026</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.break1.name">Christmas Holidays</div>
+            </div>
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.term2.label">2nd Term</div>
+              <div class="cal-term-item__dates">Dec 1, 2025 – Mar 6, 2026</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.term2.name">Second Term</div>
+            </div>
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.break2.label">Holiday Break</div>
+              <div class="cal-term-item__dates">Apr 2 – Apr 20, 2026</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.break2.name">Easter Holidays</div>
+            </div>
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.term3.label">3rd Term</div>
+              <div class="cal-term-item__dates">Mar 9 – Jun 13, 2026</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.term3.name">Third Term</div>
+            </div>
+            <div class="cal-term-item">
+              <div class="cal-term-item__label" data-i18n="cal_page.exams.label">Exams &amp; Summer</div>
+              <div class="cal-term-item__dates">May 11 – Jul 31, 2026</div>
+              <div class="cal-term-item__name" data-i18n="cal_page.exams.name">Official Exams · Long Holiday</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="admissions-cta" aria-labelledby="cal-cta-heading">
+      <div class="container admissions-cta__inner">
+        <div class="admissions-cta__text">
+          <p class="section-eyebrow section-eyebrow--light" data-i18n="cal_page.cta.eyebrow">Plan Ahead</p>
+          <h2 id="cal-cta-heading" class="admissions-cta__heading" style="white-space: nowrap; font-size: clamp(1.25rem, 3.2vw, 2.5rem);" data-i18n="cal_page.cta.heading">Ready to Join P&amp;O for 2025–26?</h2>
+          <p class="admissions-cta__sub" data-i18n="cal_page.cta.sub">Enrollment for the upcoming academic year is now open. Secure your child's place today, spaces are limited and we welcome families in French and English.</p>
+        </div>
+        <div class="admissions-cta__actions">
+          <a href="admissions.html#enroll" class="btn btn--gold btn--lg" data-i18n="cal_page.cta.btn1">Enroll Your Child</a>
+          <a href="admissions.html#visit" class="btn btn--outline-white btn--lg" data-i18n="cal_page.cta.btn2">Schedule a Visit</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container footer__top-grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="P&O International Learning Academy Home">
+            <img src="assets/logo.jpg" alt="P&O International Learning Academy" width="52" height="52" />
+            <div>
+              <span class="footer__logo-text">P&amp;O International</span>
+              <span class="footer__logo-sub">Learning Academy</span>
+            </div>
+          </a>
+          <address class="footer__address">
+            <p>Logpom (Obama City)<br>Douala 5th District, Cameroon</p>
+            <p>
+              <a href="tel:+18176633566">+1 (817) 663-3566</a><br>
+              <a href="tel:+237673613507">+(237) 673 61 35 07</a><br>
+              <a href="tel:+237691702015">+(237) 691 70 20 15</a>
+            </p>
+            <p><a href="mailto:info@pointernationallearningacademy.org">info@pointernationallearningacademy.org</a></p>
+            <p class="footer__hours" data-i18n="footer.hours">Mon–Fri &nbsp; 7:00 AM – 5:00 PM</p>
+          </address>
+          <div class="footer__social" aria-label="Follow us on social media">
+            <a href="https://www.facebook.com/pointernationallearningacademy" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#instagram" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#twitter" class="social-icon" aria-label="X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#tiktok" class="social-icon" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.73a8.17 8.17 0 0 0 4.78 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/></svg>
+            </a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col1">Our School</h4>
+            <ul role="list">
+              <li><a href="about.html#mission" data-i18n="footer.link.mission">Mission &amp; Values</a></li>
+              <li><a href="about.html#pillars" data-i18n="footer.link.approach">Our Approach</a></li>
+              <li><a href="about.html#about" data-i18n="footer.link.about-us">About Us</a></li>
+              <li><a href="school-life.html" data-i18n="footer.link.school-life">School Life</a></li>
+              <li><a href="staff.html" data-i18n="footer.link.our-team">Our Team</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col2">Admissions</h4>
+            <ul role="list">
+              <li><a href="admissions.html#enroll" data-i18n="footer.link.enroll">Enroll Now</a></li>
+              <li><a href="admissions.html#visit" data-i18n="footer.link.visit">Schedule a Visit</a></li>
+              <li><a href="admissions.html#fees" data-i18n="footer.link.fees">Fees &amp; Scholarships</a></li>
+              <li><a href="contact.html" data-i18n="footer.link.contact-admissions">Contact Admissions</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col3">Academics</h4>
+            <ul role="list">
+              <li><a href="academics.html#preschool" data-i18n="footer.link.preschool">Preschool (Maternelle)</a></li>
+              <li><a href="academics.html#primary" data-i18n="footer.link.primary">Primary (Primaire)</a></li>
+              <li><a href="academics.html#online" data-i18n="footer.link.online">Online Learning</a></li>
+              <li><a href="school-life.html" data-i18n="footer.link.extracurriculars">Extracurriculars</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-heading" data-i18n="footer.col4">Quick Links</h4>
+            <ul role="list">
+              <li><a href="announcements.html" data-i18n="util.announcements">Announcements</a></li>
+              <li><a href="calendar.html" data-i18n="footer.link.calendar">School Calendar</a></li>
+              <li><a href="announcements.html" data-i18n="footer.link.announcements">Announcements</a></li>
+              <li><a href="contact.html" data-i18n="footer.link.contact-us">Contact Us</a></li>
+              <li><a href="admissions.html" data-i18n="footer.link.admissions">Admissions</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy" data-i18n="footer.copy">© 2025 P&amp;O International Learning Academy · Douala, Cameroon. All rights reserved.</p>
+        <nav aria-label="Legal links">
+          <a href="#privacy" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#terms" data-i18n="footer.terms">Terms of Use</a>
+          <a href="#accessibility" data-i18n="footer.accessibility">Accessibility</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-fab" aria-label="Contact us" id="chat-fab">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="chat-fab__label" data-i18n="chat.label">Contact Us</span>
+  </button>
+  <div class="modal-backdrop" id="modal-backdrop" hidden aria-hidden="true"></div>
+  <div class="contact-modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="contact-modal__panel">
+      <button class="contact-modal__close" id="modal-close" aria-label="Close contact panel">&#x2715;</button>
+      <h2 class="contact-modal__title" id="modal-title" data-i18n="modal.title">Contact P&amp;O Academy</h2>
+      <p class="contact-modal__subtitle" data-i18n="modal.subtitle">We'd love to hear from you. Reach us in French or English.</p>
+      <hr class="contact-modal__divider" />
+      <div class="contact-modal__row">
+        <div class="contact-modal__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.57a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="contact-modal__info">
+          <span class="contact-modal__label" data-i18n="modal.phone">Phone</span>
+          <div class="contact-modal__value">
+            <a href="tel:+18176633566">+1 (817) 663-3566</a><br>
+            <a href="tel:+237673613507">+(237) 673 61 35 07</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-modal__row">
+        <div class="contact-modal__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div class="contact-modal__info">
+          <span class="contact-modal__label" data-i18n="modal.email-lbl">Email</span>
+          <div class="contact-modal__value">
+            <a href="mailto:info@pointernationallearningacademy.org">info@pointernationallearningacademy.org</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-modal__actions">
+        <a href="mailto:info@pointernationallearningacademy.org" class="btn btn--primary" data-i18n="modal.send-email">Send Email</a>
+        <a href="tel:+237673613507" class="btn btn--outline-green" data-i18n="modal.call-us">Call Us</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="lang.js"></script>
+  <script src="events-data.js"></script>
+  <script>
+    // ─── CALENDAR ────────────────────────────────────────────────
+    (function() {
+      const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+      const MONTH_SHORT = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+
+      // Use shared data from events-data.js
+      var HOLIDAY_RANGES = PO_HOLIDAY_RANGES;
+      var HOLIDAY_DATES  = PO_HOLIDAY_DATES;
+      var EVENTS         = PO_EVENTS;
+
+      function isHoliday(y, m, d) {
+        if (HOLIDAY_DATES[y + '-' + m + '-' + d]) return true;
+        var date = new Date(y, m - 1, d);
+        for (var i = 0; i < HOLIDAY_RANGES.length; i++) {
+          if (date >= HOLIDAY_RANGES[i].start && date <= HOLIDAY_RANGES[i].end) return true;
+        }
+        return false;
+      }
+
+      var today = new Date();
+      var current = { year: today.getFullYear(), month: today.getMonth() };
+
+      // Keep the legend's "Today" badge in sync with the real date
+      var legendToday = document.getElementById('cal-legend-today');
+      if (legendToday) legendToday.textContent = today.getDate();
+
+      function key(y, m, d) { return y + '-' + m + '-' + d; }
+
+      function renderCalendar() {
+        var y = current.year, m = current.month;
+        document.getElementById('cal-month-label').textContent = MONTHS[m] + ' ' + y;
+
+        var firstDay = new Date(y, m, 1).getDay(); // 0=Sun
+        // Convert to Monday-first (Mon=0..Sun=6)
+        var startOffset = (firstDay === 0 ? 6 : firstDay - 1);
+        var daysInMonth = new Date(y, m + 1, 0).getDate();
+        var prevDays = new Date(y, m, 0).getDate();
+
+        var grid = document.getElementById('cal-grid');
+        // Clear existing days (keep header row = first 7 children)
+        var children = Array.from(grid.children);
+        children.slice(7).forEach(function(c) { c.remove(); });
+
+        // Prev month days
+        for (var p = startOffset - 1; p >= 0; p--) {
+          var d = prevDays - p;
+          var cell = document.createElement('div');
+          cell.className = 'cal-grid__day cal-grid__day--other';
+          cell.setAttribute('role', 'gridcell');
+          cell.setAttribute('aria-label', MONTHS[(m - 1 + 12) % 12] + ' ' + d);
+          var numSpan = document.createElement('span');
+          numSpan.className = 'cal-grid__day-num';
+          numSpan.textContent = d;
+          cell.appendChild(numSpan);
+          grid.appendChild(cell);
+        }
+
+        // Current month days
+        for (var day = 1; day <= daysInMonth; day++) {
+          var k = key(y, m + 1, day);
+          var isToday = (day === today.getDate() && m === today.getMonth() && y === today.getFullYear());
+          var hasEvent = EVENTS[k] && EVENTS[k].length > 0;
+          var onHoliday = isHoliday(y, m + 1, day);
+
+          var cell = document.createElement('div');
+          var cls = 'cal-grid__day';
+          if (onHoliday) cls += ' cal-grid__day--holiday';
+          if (isToday)   cls += ' cal-grid__day--today';
+          if (hasEvent)  cls += ' cal-grid__day--has-event';
+          cell.className = cls;
+          cell.setAttribute('role', 'gridcell');
+          cell.setAttribute('aria-label', MONTHS[m] + ' ' + day + (hasEvent ? ', has event' : '') + (onHoliday ? ', holiday' : ''));
+          var numSpan = document.createElement('span');
+          numSpan.className = 'cal-grid__day-num';
+          numSpan.textContent = day;
+          cell.appendChild(numSpan);
+
+          if (hasEvent) {
+            var dot = document.createElement('span');
+            dot.className = 'cal-grid__dot';
+            dot.setAttribute('aria-hidden', 'true');
+            cell.appendChild(dot);
+            cell.addEventListener('click', (function(k){ return function() { scrollToEvent(k); }; })(k));
+          }
+          grid.appendChild(cell);
+        }
+
+        // Next month fill
+        var total = startOffset + daysInMonth;
+        var nextFill = total % 7 === 0 ? 0 : 7 - (total % 7);
+        for (var n = 1; n <= nextFill; n++) {
+          var cell = document.createElement('div');
+          cell.className = 'cal-grid__day cal-grid__day--other';
+          cell.setAttribute('role', 'gridcell');
+          var numSpan = document.createElement('span');
+          numSpan.className = 'cal-grid__day-num';
+          numSpan.textContent = n;
+          cell.appendChild(numSpan);
+          grid.appendChild(cell);
+        }
+
+        renderEvents();
+      }
+
+      function renderEvents() {
+        var y = current.year, m = current.month + 1;
+        var container = document.getElementById('cal-events');
+        container.innerHTML = '';
+
+        var found = false;
+        var daysInMonth = new Date(y, m, 0).getDate();
+        for (var d = 1; d <= daysInMonth; d++) {
+          var k = key(y, m, d);
+          if (!EVENTS[k]) continue;
+          EVENTS[k].forEach(function(ev) {
+            found = true;
+            var item = document.createElement('div');
+            item.className = 'cal-event-item' + (ev.gold ? ' cal-event-item--gold' : '');
+            item.id = 'ev-' + k;
+            item.innerHTML =
+              '<div class="cal-event-item__date">' +
+                '<span class="cal-event-item__month">' + MONTH_SHORT[m - 1] + '</span>' +
+                '<span class="cal-event-item__day">' + (d < 10 ? '0' + d : d) + '</span>' +
+              '</div>' +
+              '<div>' +
+                '<span class="cal-event-item__title">' + ev.title + '</span>' +
+                '<span class="cal-event-item__time">' + ev.time + '</span>' +
+              '</div>';
+            container.appendChild(item);
+          });
+        }
+        if (!found) {
+          container.innerHTML = '<p style="color:var(--ink-muted);font-size:0.9rem;">No events scheduled this month.</p>';
+        }
+      }
+
+      function scrollToEvent(k) {
+        var el = document.getElementById('ev-' + k);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      document.getElementById('cal-prev').addEventListener('click', function() {
+        current.month--;
+        if (current.month < 0) { current.month = 11; current.year--; }
+        renderCalendar();
+      });
+      document.getElementById('cal-next').addEventListener('click', function() {
+        current.month++;
+        if (current.month > 11) { current.month = 0; current.year++; }
+        renderCalendar();
+      });
+
+      renderCalendar();
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+;/*FB_PKG_DELIM*/
+
+__d("XManusUpsellRedirectControllerRouteBuilder",["jsRouteBuilder"],(function(t,n,r,o,a,i,l){var e=r("jsRouteBuilder")("/manus_growth/upsell_redirect/",Object.freeze({is_go_to_web:!0}),void 0),s=e;l.default=s}),98);
